@@ -1,26 +1,68 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-serif-display), ui-serif, Georgia, serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink: #0b0a12;
+  --color-ink-soft: #16141f;
+  --color-plum: #1d0f33;
+  --color-violet: #7c3aed;
+  --color-lilac: #c4b5fd;
+  --color-orange: #f97316;
+  --color-pink: #ec4899;
+  --color-muted: #9b98a6;
+  --color-surface: #f6f4fa;
+  --color-mist: #f1f3f9;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  /* Scale the whole rem-based layout up on large displays. */
+  @media (min-width: 1920px) {
+    html {
+      font-size: 112.5%;
+    }
+  }
+  @media (min-width: 2400px) {
+    html {
+      font-size: 125%;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    @apply bg-surface text-ink font-sans antialiased;
+  }
+  section[id] {
+    scroll-margin-top: 1.5rem;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-violet;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@utility text-gradient-accent {
+  background-image: linear-gradient(90deg, var(--color-orange), var(--color-pink));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility text-gradient-lilac {
+  background-image: linear-gradient(90deg, #c4b5fd, #f5f3ff 55%, #f5d0fe);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility bg-gradient-cta {
+  background-image: linear-gradient(90deg, #a855f7, #ec4899);
 }
