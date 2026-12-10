@@ -94,7 +94,7 @@ export function Header() {
 
         <a
           ref={pillRef}
-          href="#contact"
+          href={`mailto:${site.email}?subject=${encodeURIComponent("Let's work together")}`}
           style={{ opacity: 0, pointerEvents: "none" }}
           tabIndex={-1}
           className="flex items-center gap-2 rounded-full bg-ink py-1.5 pl-1.5 pr-4 text-white shadow-lg shadow-ink/20 transition-colors hover:bg-ink-soft sm:gap-3 sm:py-2 sm:pl-2 sm:pr-6"
