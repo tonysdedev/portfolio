@@ -7,7 +7,7 @@ import { site } from "@/data/site";
 import { Icon } from "@/components/ui/Icon";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-export const resumeHref = `${basePath}/Tony_Singh_Resume.pdf`;
+export const resumeHref = `${basePath}/Shiv_Singh_Resume.pdf`;
 
 /** Monogram used in the header and footer. */
 export function Logo({ className = "" }: { className?: string }) {

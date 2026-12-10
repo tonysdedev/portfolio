@@ -9,23 +9,23 @@ import streetLinkShot from "@/assets/projects/streetlink.webp";
 import streetLinkMark from "@/assets/logos/streetlink-mark.svg";
 
 /**
- * All site content lives here. Text is taken from Tony Singh's CV.
+ * All site content lives here. Text is taken from Shiv Singh's CV.
  * Anything wrapped in [square brackets] or marked PLACEHOLDER is not real
  * information yet — replace it before publishing.
  */
 
 export const site = {
-  name: "Tony Singh",
-  roleLines: ["FULL STACK", "DEVELOPER"] as const,
+  name: "Shiv Singh",
+  roleLines: ["FRONTEND", "DEVELOPER"] as const,
   description:
-    "Full Stack Developer building web applications, REST APIs, automation and AI-integrated products end to end.",
-  email: "tonysdedev@gmail.com",
+    "Frontend Developer building web applications, REST APIs, automation and AI-integrated products end to end.",
+  email: "shivsdedev@gmail.com",
   phone: "+91 8081328510",
   address: "Delhi, India",
   timeZone: "Asia/Kolkata",
   timeZoneLabel: "IST",
   availability: "Immediate Remote Joiner",
-  bookingUrl: "mailto:tonysdedev@gmail.com?subject=15%20min%20call", // swap for a Calendly/Cal.com link if you have one
+  bookingUrl: "mailto:shivsdedev@gmail.com?subject=15%20min%20call", // swap for a Calendly/Cal.com link if you have one
 };
 
 export const navLinks = [
@@ -50,7 +50,7 @@ export const clientLogos: Client[] = [
 export type HeadlinePart = { text: string; tone: "accent" | "strong" | "muted" };
 
 export const aboutHeadline: HeadlinePart[] = [
-  { text: "Full Stack Developer", tone: "accent" },
+  { text: "Frontend Developer", tone: "accent" },
   { text: " with 6+ years of professional experience building web applications, REST APIs,", tone: "strong" },
   { text: " automation and AI-integrated products end to end.", tone: "muted" },
 ];
@@ -194,35 +194,35 @@ export const testimonials: Testimonial[] = [
     client: "Mastery Made",
     role: "Mastery Made",
     quote:
-      "Tony took a fairly ambitious idea, a multi-agent AI assistant for our influencer platform, and turned it into something that actually works in production. He thinks in systems, communicates clearly across time zones and never left us guessing about where things stood.",
+      "Shiv took a fairly ambitious idea, a multi-agent AI assistant for our influencer platform, and turned it into something that actually works in production. He thinks in systems, communicates clearly across time zones and never left us guessing about where things stood.",
   },
   {
     name: "Bhawna Singh",
     client: "ColorLays",
     role: "Founder, ColorLays",
     quote:
-      "I wanted the store to feel as handmade as the art itself, and Tony understood that from day one. The site is elegant, easy for me to manage, and my customers love browsing it.",
+      "I wanted the store to feel as handmade as the art itself, and Shiv understood that from day one. The site is elegant, easy for me to manage, and my customers love browsing it.",
   },
   {
     name: "Emmanuel",
     client: "Street Link",
     role: "Street Link",
     quote:
-      "Tony brought real rigour to our ML work. He built the pipelines end to end and made sure the reports coming in were processed reliably, which matters when the goal is getting help to people faster.",
+      "Shiv brought real rigour to our ML work. He built the pipelines end to end and made sure the reports coming in were processed reliably, which matters when the goal is getting help to people faster.",
   },
   {
     name: "Sanyog Gupta",
     client: "Drivman",
     role: "Drivman",
     quote:
-      "Matching every mat to the exact car brand and model is not simple, but Tony made the catalogue feel effortless for our customers. Quick, dependable and always a step ahead.",
+      "Matching every mat to the exact car brand and model is not simple, but Shiv made the catalogue feel effortless for our customers. Quick, dependable and always a step ahead.",
   },
   {
     name: "Anuj Mittal",
     client: "Ace Institute",
     role: "Ace Institute",
     quote:
-      "The marketplace automation Tony set up saves our team hours of manual work every week. He listened carefully, delivered on time and was happy to refine things until they fit the way we work.",
+      "The marketplace automation Shiv set up saves our team hours of manual work every week. He listened carefully, delivered on time and was happy to refine things until they fit the way we work.",
   },
 ];
 
