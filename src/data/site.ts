@@ -5,7 +5,6 @@ import colorLaysShot from "@/assets/projects/colorlays.webp";
 import drivmanMark from "@/assets/logos/drivman-mark.webp";
 import aceLogo from "@/assets/logos/ace.webp";
 import colorLaysMark from "@/assets/logos/colorlays-mark.webp";
-import streetLinkShot from "@/assets/projects/streetlink.webp";
 import streetLinkMark from "@/assets/logos/streetlink-mark.svg";
 
 /**
@@ -18,7 +17,7 @@ export const site = {
   name: "Shiv Singh",
   roleLines: ["FRONTEND", "DEVELOPER"] as const,
   description:
-    "Frontend Developer building web applications, REST APIs, automation and AI-integrated products end to end.",
+    "Frontend Developer building web applications and user-facing, AI-powered products for clients across e-commerce, education and the public sector.",
   email: "shivsdedev@gmail.com",
   phone: "+91 8081328510",
   address: "Delhi, India",
@@ -51,15 +50,15 @@ export type HeadlinePart = { text: string; tone: "accent" | "strong" | "muted" }
 
 export const aboutHeadline: HeadlinePart[] = [
   { text: "Frontend Developer", tone: "accent" },
-  { text: " with 6+ years of professional experience building web applications, REST APIs,", tone: "strong" },
-  { text: " automation and AI-integrated products end to end.", tone: "muted" },
+  { text: " with 6+ years of professional experience building web applications and user-facing products,", tone: "strong" },
+  { text: " for clients across e-commerce, education and the public sector.", tone: "muted" },
 ];
 
 export const aboutIntro =
-  "Works across Python, FastAPI, Django/DRF, MySQL, PostgreSQL, MongoDB and Redis, with hands-on experience in LLM integration (GPT and Claude APIs), agentic AI workflows and ML model deployment. Comfortable working with international teams across time zones and open to remote-first roles.";
+  "Builds web applications for clients across e-commerce, education and public-sector platforms, from online stores to AI-powered products with chat-based assistants. A background in REST APIs (Python, FastAPI, Django REST Framework) and LLM integration (GPT and Claude APIs) means the interfaces connect cleanly to the services behind them. Comfortable working with international teams across time zones and open to remote-first roles.";
 
 export const stats = {
-  experience: { value: "6+", label: "Years of professional experience building web applications, REST APIs and AI products." },
+  experience: { value: "6+", label: "Years of professional experience building web applications and user-facing products." },
   award: { title: "Best Programmer of the Year", detail: "Digi Interacts · 2024" },
   availability: { value: "Remote", label: "Immediate joiner, open to remote-first roles" },
   highlight:
@@ -68,12 +67,12 @@ export const stats = {
 
 export const experience = [
   {
-    role: "Freelance Full Stack Developer",
+    role: "Freelance Developer",
     company: "Independent clients",
     period: "2024 – Present",
     points: [
-      "Build backend services with Python and FastAPI and integrate LLM capabilities (Claude, GPT) into production workflows.",
-      "Packaged and deployed ML models with BentoML, managed with Docker and CI/CD workflows.",
+      "Deliver end-to-end web projects for independent clients across e-commerce, education and public-sector platforms.",
+      "Developed a chat-based assistant management system with multi-agent coordination for Align360 Influencer.",
     ],
   },
   {
@@ -90,17 +89,16 @@ export const experience = [
     company: "DigiCoders Technologies, Lucknow",
     period: "2019 – 2022",
     points: [
-      "Developed and maintained backend systems with Django REST Framework, MySQL and Redis.",
-      "Designed and implemented RESTful APIs focused on performance, security and maintainability.",
+      "Worked on Online Form India, a centralised platform for government and public-sector forms.",
+      "Designed support for multiple form workflows with validation, dynamic fields and user-friendly data processing.",
     ],
   },
 ];
 
 export const skills = [
-  { group: "Backend", items: ["Python", "FastAPI", "Django", "Django REST Framework", "Microservices"] },
-  { group: "Data", items: ["MySQL", "PostgreSQL", "MongoDB", "Redis", "Firestore"] },
-  { group: "AI & ML", items: ["OpenAI GPT", "Claude API", "Agentic AI", "Prompt Automation", "Fine-tuning", "BentoML"] },
-  { group: "Cloud & DevOps", items: ["AWS Lambda", "SQS", "S3", "AppSync", "Docker", "CI/CD", "Git"] },
+  { group: "API Integration", items: ["RESTful APIs", "OpenAI GPT", "Claude API", "Agentic AI"] },
+  { group: "Supporting Backend", items: ["Python", "FastAPI", "Django REST Framework"] },
+  { group: "Tools & Delivery", items: ["Git", "Docker", "CI/CD", "AWS", "Jira"] },
 ];
 
 export const education = {
@@ -123,26 +121,13 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Street",
-    titleAccent: "Link",
-    client: "Emmanuel",
-    description:
-      "AI/ML work for a UK government-backed platform that helps connect people sleeping rough with local support services. Built end-to-end ML pipelines and LLM-based processing of user-reported data to help authorities respond faster.",
-    tags: ["ML Pipelines", "LLM", "Fine-tuning", "EDA"],
-    theme: "sunset",
-    href: "https://thestreetlink.org.uk",
-    image: streetLinkShot,
-  },
-  {
-    title: "Mastery",
-    titleAccent: "Made",
-    client: "Jason McDonald",
-    description:
-      "Align360 Influencer, an AI-driven influencer platform in the MasteryMade ecosystem. Built agentic AI workflows, a chat-based assistant management system with multi-agent coordination, and FastAPI services for real-time AI interactions.",
-    tags: ["Agentic AI", "Multi-agent", "FastAPI", "Prompt Automation"],
-    theme: "blue",
-    href: "https://masterymade.com",
-    image: masteryMadeShot,
+    title: "Drivman",
+    client: "Sanyog Gupta",
+    description: "E-commerce platform for car accessories, with floor mats matched to each car's exact brand and model.",
+    tags: ["E-commerce", "Car Accessories"],
+    theme: "lavender",
+    href: "https://drivman.com",
+    image: drivmanShot,
   },
   {
     title: "Color",
@@ -156,13 +141,24 @@ export const projects: Project[] = [
     image: colorLaysShot,
   },
   {
-    title: "Drivman",
-    client: "Sanyog Gupta",
-    description: "E-commerce platform for car accessories, with floor mats matched to each car's exact brand and model.",
-    tags: ["E-commerce", "Car Accessories"],
+    title: "Mastery",
+    titleAccent: "Made",
+    client: "Jason McDonald",
+    description:
+      "Align360 Influencer, an AI-driven influencer platform in the MasteryMade ecosystem where users manage AI assistants and their followers. Built a chat-based assistant management system with multi-agent coordination.",
+    tags: ["Chat Assistant", "Agentic AI", "Multi-agent"],
+    theme: "blue",
+    href: "https://masterymade.com",
+    image: masteryMadeShot,
+  },
+  {
+    title: "Online Form",
+    titleAccent: "India",
+    client: "DigiCoders Technologies",
+    description:
+      "Centralised platform for government and public-sector forms, with multiple form workflows, validation and dynamic fields, and a GPT-powered chatbot that guides users through form selection.",
+    tags: ["Form Workflows", "Dynamic Fields", "GPT Chatbot"],
     theme: "lavender",
-    href: "https://drivman.com",
-    image: drivmanShot,
   },
   {
     title: "ACE",
@@ -173,15 +169,6 @@ export const projects: Project[] = [
     theme: "ember",
     image: aceLogo,
     imageIsLogo: true,
-  },
-  {
-    title: "Online Form",
-    titleAccent: "India",
-    client: "DigiCoders Technologies",
-    description:
-      "Centralised platform for government and public-sector forms, with automated form-filling agents, REST APIs on Django REST Framework and a GPT-powered chatbot that guides users through form selection.",
-    tags: ["Django REST", "MySQL", "Redis", "GPT Chatbot"],
-    theme: "lavender",
   },
 ];
 
@@ -229,15 +216,11 @@ export const testimonials: Testimonial[] = [
 export const faqs = [
   {
     q: "What kind of projects do you take on?",
-    a: "End-to-end software, automation and AI integration projects for clients across e-commerce, education and public-sector platforms.",
-  },
-  {
-    q: "What is your tech stack?",
-    a: "Python, FastAPI, Django and Django REST Framework on the backend; MySQL, PostgreSQL, MongoDB, Redis and Firestore for data; AWS (Lambda, SQS, S3, AppSync), Docker, CI/CD and Git for delivery.",
+    a: "End-to-end web projects for clients across e-commerce, education and public-sector platforms, from online stores to AI-powered products.",
   },
   {
     q: "Do you work with AI and LLMs?",
-    a: "Yes: LLM integration (OpenAI GPT, Claude API), agentic AI workflows, prompt automation, EDA, model training and fine-tuning, and ML model deployment with BentoML.",
+    a: "Yes: LLM integration (OpenAI GPT, Claude API) into user-facing products, including a chat-based assistant management system and a GPT-powered chatbot that guides users through forms.",
   },
   {
     q: "Are you available for remote work?",
